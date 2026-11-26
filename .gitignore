@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+player_scores.json
+quiz_data.json
+.buildozer/
+bin/
+*.keystore
+*.jks
+local.properties
